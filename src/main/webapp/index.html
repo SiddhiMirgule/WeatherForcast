@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather Forecasting App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Background Video -->
+<video autoplay muted loop id="bg-video" src="videos/default.mp4"></video>
+
+<!-- Overlay Content -->
+<div class="landing-container">
+
+    <!--  <img src="images/weather-logo.png" class="logo" alt="Weather Logo">-->
+
+    <h1>Welcome to the Weather Forecasting App</h1>
+
+    <p class="tech">
+        Technologies Used:
+        HTML, CSS, JS, Java, Servlet, JSP, OpenWeather API
+    </p>
+
+    <!-- Search Form -->
+    <form action="MyServlet" method="post" class="searchInput">
+        <input type="text"
+               placeholder="Enter City Name"
+               name="city"
+               required>
+
+        <button type="submit">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+    </form>
+
+</div>
+
+<script src="myScript.js"></script>
+
+</body>
+</html>
